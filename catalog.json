@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "keyId": "production-2026",
-  "signature": "-H9RAnFX4cWOyMBRIqiZ4sr5oEqzaV2zr0EOClki3eDHr-8Nf4fPoQFPIqrBUrwNEpJY1t5G5-yx3KdlNIp0AA",
+  "signature": "ScdFz077yoq2yYes841d7uTZ9SYBDVJv1islE_OQqZgvJCSOKBD1y2rjAC_IR2KsyEbZx_INqU1ihUR_NcS2CA",
   "catalog": {
     "schemaVersion": 1,
-    "serial": 14,
+    "serial": 15,
     "plugins": [
       {
         "id": "unreal",
@@ -23,9 +23,9 @@
         "repository": "https://github.com/kornholiox/blender-mcp",
         "distribution": {
           "kind": "artifact",
-          "digest": "ffa2e8a242dff03d8eba50a4e1e23cfe6f2ada7638fb80e8763134f4b298b4ce",
+          "digest": "142a096a511a50b26c4fdd42f77ca32bfd6bbea20c708165439118ca6a6b5f52",
           "keyId": "production-2026",
-          "signature": "9n0F5gZouUPpZhaS-fvZ5cFSgs_3-xzHQIbCOd9Lm83-h1VETAVaIyBrfU6wLgE_WEMI3V8T_pxnM_9etMgPDg"
+          "signature": "sRQpvzAVIs9pvp37_vnFGhvtjZUvxzoiJnYlH4H0qs5w9X5sNSuPqnY0VuBHKAyXwP803Dktuu0ZDVgNLekjAA"
         }
       },
       {
