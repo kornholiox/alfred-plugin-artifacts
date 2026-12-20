@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "keyId": "production-2026",
-  "signature": "UL3EarH4APbDFxAUVK5CV1a5vrSHgE6_2WTkZuC-lRaAE7xcL-ulgbAZ5BKedvT4wxw2SKRISueigH_CGIBBDw",
+  "signature": "-H9RAnFX4cWOyMBRIqiZ4sr5oEqzaV2zr0EOClki3eDHr-8Nf4fPoQFPIqrBUrwNEpJY1t5G5-yx3KdlNIp0AA",
   "catalog": {
     "schemaVersion": 1,
-    "serial": 13,
+    "serial": 14,
     "plugins": [
       {
         "id": "unreal",
@@ -133,9 +133,9 @@
         "repository": "https://github.com/kornholiox/nuke-mcp",
         "distribution": {
           "kind": "artifact",
-          "digest": "20d311cc92aeca7d6b580a66043d3257e1c9c6e4e72de21c53688c8b0da925ef",
+          "digest": "5049a02f50d383f9f6c200797e478205cd9c5f81c1ac8d5406e46dafc8955d6d",
           "keyId": "production-2026",
-          "signature": "9RiuNNr0sRkX9GpIo5Z4qLeYzGh-m4MXHJ7UNc0b8DxVkTA_skHRTDt9osiG_W43NVRV3FjD-OPJWxMYDgJ0Cg"
+          "signature": "Rwr3cuPwgGxdcK0OVLmqvXO5lu37yJR3-8J0Bx8Yq7ESDG-EsFufpo7Ki5J-Cd9aXiIjE7kuQvnWoJkhYso5AQ"
         }
       },
       {
