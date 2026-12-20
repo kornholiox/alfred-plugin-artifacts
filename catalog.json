@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "keyId": "production-2026",
-  "signature": "ScdFz077yoq2yYes841d7uTZ9SYBDVJv1islE_OQqZgvJCSOKBD1y2rjAC_IR2KsyEbZx_INqU1ihUR_NcS2CA",
+  "signature": "EAanbOjh0BnhQe33gl-cAm_D8pVg0WiQfFHhme4cHMX11DtNFb6dwWiFzsPhT8pTg_dt0jIkKQoU6_X1ZbA1Bw",
   "catalog": {
     "schemaVersion": 1,
-    "serial": 15,
+    "serial": 16,
     "plugins": [
       {
         "id": "unreal",
@@ -100,9 +100,9 @@
         "repository": "https://github.com/kornholiox/maya-mcp",
         "distribution": {
           "kind": "artifact",
-          "digest": "a007f27c51e807650b43bc7d3ee491f77fbb750ba1d14d4575c0f135d4ccef96",
+          "digest": "c7da7aba5d4181f8ae639fce657a8d7bb75bf8b77bcd1c4cc2e3c65771d5e299",
           "keyId": "production-2026",
-          "signature": "6Bv6lO80Nu4Fc9gP4p6snlvVnhx4DZOZncKy-NTMPzyLvkNWOukLS-tDmsS3JzCa3Jo-7Kfb-1a8R2PEJWc-DQ"
+          "signature": "ryCHEEKGlemNoOxIEKocKvKkcrQolkWFs7rh3g8LDbMXzDP4e33NZ64pmtwT8cDX68hs5SXeMXhvL2L-X8UfDQ"
         }
       },
       {
