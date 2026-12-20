@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "keyId": "production-2026",
-  "signature": "AJJrzOlHUbjazPoG0QsOGhff0_rHdqg_SmjOfuSuexLBmLZ_qHqsLhW_gD7B0zcOuHj14oaNWVdw2U3j-dbfDA",
+  "signature": "KizKsu0SIUKXqkD3A-Hp7eHzynjjS7lBQiZX3QkR04TfFrcncy_J0yMSz9Glf5lE-1Hbf1Y1BllvLIg-kYsJAA",
   "catalog": {
     "schemaVersion": 1,
-    "serial": 11,
+    "serial": 12,
     "plugins": [
       {
         "id": "unreal",
@@ -111,9 +111,9 @@
         "repository": "https://github.com/kornholiox/rhino-mcp",
         "distribution": {
           "kind": "artifact",
-          "digest": "6ade392726cc17fd9c99e219b041e6833d19541ba29d89984803cc28b9a8c766",
+          "digest": "2d62fa1ce67fdd1a6e1f96b570dc4430f83dfb6a77f8dda8dd94bbf78ede6f61",
           "keyId": "production-2026",
-          "signature": "Iyz_LBqHwNOlwmdfvR8caJSMkNVT78AMuOcdfllEPg7-OOOyadXEaLc1NTO5osMPZ6Y5h72OvSTrel513O8XBQ"
+          "signature": "YiTWYbm_xsu6DoJBg2FLs6Dt65DlRcdftyhc2Tw-kbmr99Kr-cC6G9dODNYPWTmKh6Djq7S_e1or5tyEc8ynAA"
         }
       },
       {
