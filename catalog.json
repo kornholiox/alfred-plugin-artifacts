@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "keyId": "production-2026",
-  "signature": "EAanbOjh0BnhQe33gl-cAm_D8pVg0WiQfFHhme4cHMX11DtNFb6dwWiFzsPhT8pTg_dt0jIkKQoU6_X1ZbA1Bw",
+  "signature": "MwBcFBNmF-ckpe3mhk_OWp9lh_xG6tAeDN9cimbxTazrvpenza1leXpoxfIcVgPxZ5Hc90sHCT5791Sw7iBnDg",
   "catalog": {
     "schemaVersion": 1,
-    "serial": 16,
+    "serial": 17,
     "plugins": [
       {
         "id": "unreal",
@@ -144,9 +144,9 @@
         "repository": "https://github.com/kornholiox/deadline-mcp",
         "distribution": {
           "kind": "artifact",
-          "digest": "e222375ad2de1a78ab40511d14dd8f6f3580169f6022b224440a854223d3327a",
+          "digest": "28f1428f5f51a5184d0e2b6cd69f3cd6265c91efaaf0df2a513848deddbdd510",
           "keyId": "production-2026",
-          "signature": "daAAvYUVhiFi-Bu7CPBGZzCkTQuQs7lIi2g5XMKmsPnUWfAn-0x_fpl_W7HX-E8OygyczGXxO2oigsDDV2EoBQ"
+          "signature": "SJssJ3IWQTuAdwtQzA4pKfAGiDjW26u6wq6e_kP9Su-j2VK9-rg3BL3pSE1_BNXkGGXmw3rh3BxeVzIzZYl_AQ"
         }
       }
     ]
