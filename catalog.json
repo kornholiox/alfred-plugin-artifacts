@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "keyId": "production-2026",
-  "signature": "KizKsu0SIUKXqkD3A-Hp7eHzynjjS7lBQiZX3QkR04TfFrcncy_J0yMSz9Glf5lE-1Hbf1Y1BllvLIg-kYsJAA",
+  "signature": "UL3EarH4APbDFxAUVK5CV1a5vrSHgE6_2WTkZuC-lRaAE7xcL-ulgbAZ5BKedvT4wxw2SKRISueigH_CGIBBDw",
   "catalog": {
     "schemaVersion": 1,
-    "serial": 12,
+    "serial": 13,
     "plugins": [
       {
         "id": "unreal",
@@ -122,9 +122,9 @@
         "repository": "https://github.com/kornholiox/houdini-mcp",
         "distribution": {
           "kind": "artifact",
-          "digest": "5837dc6300c1e3a7de351e0cb93a96bfeac31824378b2a313e6b64d42d7932bb",
+          "digest": "89b89ce3d9280a279c0e99e43bd8e1b5e92a1b444c31fbc8709775e7156d2835",
           "keyId": "production-2026",
-          "signature": "MJ3ttxVOhbOxgNAteZE3L4Dpk296l4P3oicUSFH07nHkK2NkJtIwFXjMRJgxWNazH4sAgMg4sqk3G68SLrxrAA"
+          "signature": "09pqjSqego9sxrFNEYM3Z6MX6TOr398exAxFi3itb2VL0rhiQWgn-PzJvKfa5gcQjIX0H_v7DbEtHqnqjEnnAQ"
         }
       },
       {
